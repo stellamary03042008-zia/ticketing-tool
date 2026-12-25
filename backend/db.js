@@ -10,7 +10,7 @@ database: process.env.DB_NAME,
 port: Number(process.env.DB_PORT) || 3306,
 
 ssl: {
-rejectUnauthorized: false
+    minVersion: 'TLSv1.2'
 },
 
 waitForConnections: true,
